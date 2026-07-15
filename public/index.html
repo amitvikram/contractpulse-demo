@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ContractPulse — Vendor Contract Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>ContractPulse</h1>
+      <p>Vendor contract dashboard — Operations</p>
+    </header>
+
+    <main>
+      <section id="summary-cards" class="cards"></section>
+
+      <section class="table-section">
+        <h2>Contracts</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Vendor</th>
+              <th>Category</th>
+              <th>Annual Value</th>
+              <th>Status</th>
+              <th>Renewal Date</th>
+              <th>Owner</th>
+            </tr>
+          </thead>
+          <tbody id="contracts-body"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
